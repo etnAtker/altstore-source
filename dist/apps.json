@@ -22,6 +22,14 @@
       "versions": [
         {
           "version": "2.2.2",
+          "buildVersion": "5726",
+          "date": "2026-12-27T13:25:45Z",
+          "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre2/PiliPlus_ios_2.2.2%2B5726.ipa",
+          "size": 25155285,
+          "minimumOSVersion": "15.0"
+        },
+        {
+          "version": "2.2.2",
           "buildVersion": "5717",
           "date": "2026-12-26T10:43:06Z",
           "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre/PiliPlus_ios_2.2.2%2B5717.ipa",
@@ -34,14 +42,6 @@
           "date": "2026-11-14T08:11:53Z",
           "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.1/PiliPlus_ios_2.2.1%2B5655.ipa",
           "size": 25053075,
-          "minimumOSVersion": "15.0"
-        },
-        {
-          "version": "2.2.0",
-          "buildVersion": "5598",
-          "date": "2026-11-03T07:43:02Z",
-          "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.0.2/PiliPlus_ios_2.2.0%2B5598.ipa",
-          "size": 24933082,
           "minimumOSVersion": "15.0"
         }
       ]
